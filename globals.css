@@ -1,0 +1,6 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{background:radial-gradient(900px 500px at 80% -10%,rgba(139,15,30,.35),transparent),#070606;color:#EDE6D6;font-family:Georgia,'Vazirmatn','Noto Naskh Arabic',serif}
+.glass{background:rgba(255,255,255,.04);border:1px solid rgba(212,175,55,.25);backdrop-filter:blur(12px);border-radius:14px}
+.gold{background:linear-gradient(135deg,#F5D76E,#B8860B);color:#1a1200;font-weight:700;border-radius:10px;padding:.6rem 1.2rem}
+input,textarea{background:#0d0b0b;border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:.6rem .8rem;width:100%;color:#EDE6D6}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
